@@ -5,3 +5,4 @@
 *.aligned
 *.keystore
 source/build/
+app/build/
