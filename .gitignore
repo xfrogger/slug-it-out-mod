@@ -1,0 +1,7 @@
+*.apk
+*.idsig
+*.obb
+*.raw
+*.aligned
+*.keystore
+source/build/
