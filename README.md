@@ -38,12 +38,12 @@ In battle the grid and slugs respond to touch on the bottom screen only. On the 
 ## Status
 
 Tested on an AYN Thor with Android 13: menus, chapter selection, moving pieces with buttons and touch, pause, mod menu, and the on-device installer.
-Not tested yet: firing slugs with the buttons, unlocking an achievement.
 
 ## Known issues
 
 - The game closes when you leave it, like the original. Finished levels are kept.
 - The "+" next to the coins shows a shop error: the original store no longer exists. Choose "No".
+- when u get damaged sometimes the bottom screen bugs for a second
 
 # Phones
 
@@ -64,7 +64,6 @@ The game is played by touch, on one screen, as in the original.
 
 - **The game is 32-bit. It cannot run on phones that only support 64-bit apps**, such as recent Pixels and, as reported by a user, the Galaxy S25+. The installer app checks this when you open it.
 - The game closes when you leave it, like the original. Finished levels are kept.
-- when u get damaged sometimes the bottom screen bugs for a second
 
 ## What you need
 
