@@ -64,7 +64,7 @@ The game is played by touch, on one screen, as in the original.
 
 - **The game is 32-bit. It cannot run on phones that only support 64-bit apps**, such as recent Pixels and, as reported by a user, the Galaxy S25+. The installer app checks this when you open it.
 - The game closes when you leave it, like the original. Finished levels are kept.
--when u get damaged sometimes the bottom screen bugs for a second
+- when u get damaged sometimes the bottom screen bugs for a second
 
 ## What you need
 
